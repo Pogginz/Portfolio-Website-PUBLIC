@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Roberts Portfolio</title>
+<style>
+
+body {
+  font-family: "Lucida Sans", sans-serif;
+  font-size: 17px;
+  background-image: url("images/Background.png");
+}
+
+
+.grid-container {
+  display: grid;
+  grid-template-areas:
+    'header'
+    'menu'
+    'main'
+    'facts'
+    'footer';
+  background-color: white;
+  gap: 10px;  
+}
+
+.header {
+  grid-area: header;
+  background-color: #032257;
+  text-align: center;
+  color: #ffffff;
+}
+
+.header > h1 {
+  font-size: 40px;
+}
+
+.menu {
+  grid-area: menu;
+  }
+  
+.menu ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li{
+padding:10px;
+margin-bottom:7px;
+border-style:groove;
+background-color:rgb(51, 116, 229);
+border-color:rgb(52, 149, 247);
+border-width:10px;
+padding-right:5%;
+}
+.menu li:hover {
+background-color: rgb(59, 144, 241);
+}
+
+  
+.content {
+  grid-area: main;
+}
+
+.content > h1 {
+  font-size: 30px;
+  margin-bottom: 7px;
+}
+
+.content > p {
+  margin-bottom: 7px;
+}
+
+.footer {
+  grid-area: footer;
+  background-color: #003acc;;
+  color: #ffffff;
+  text-align: center;
+}
+
+@media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 3 / span 6;}
+  .footer {grid-area: 4 / span 6;}
+}
+
+@media (min-width: 768px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 2 / span 1;}
+  .footer {grid-area: 3 / span 6;}
+}
+
+.box {
+  display:inline-block;
+  width:100%;
+  text-align:center;
+}
+img {
+  display:inline-block;
+  width:768px;
+  margin:0 auto;
+}
+
+@media only screen and (max-width: 767px) {
+    img {
+        width:100%;
+    }
+}
+
+.links {
+  position: relative;
+  text-align: center
+}
+/* Hide element if the viewport width is 600px or less */
+
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+
+<div class="grid-container">
+
+
+<div class="header"><h1>Robert's Portfolio</h1></div>
+
+<div class="menu">
+  <ul>
+    <li><a href="Work.html">My Work</a></li>
+    <li><a href="index.html">About Me</a></li>
+    <li><a href="Contact.html">Contact Me</a></li>
+    <li><a href="Resume.html">My Resume</a></li>
+  </ul>
+</div>
+<br>
+
+        
+<div class="content">
+  <h2>My Work!</h2>
+  <p>I've made two full games so far and two work in progress games. The finished games are both visual novels. Visual novels are games that really put story first and have a lot of talking between characters with many different choices to make like a choose your own adventure novel.
+     One of the games that is a work in progress is a personal project and the other work in progress is a group rythm game project. You can find more about these games below.
+  </p>
+  <h3>Stereotypical American Highschool</h3>
+  <p> This is the first game I made that I consider to be fully developed. It was made in my first game development class in the game engine Construct 3.
+    It's a comedy and it's about a school in the micro nation of Molossia filled with comedic characters based off different tropes and character archetypes that are heavily exaggerated to a comical degree.
+    Things you would never see in a real life school like a wizard for a janitor or a girl who does energy drink commercials drinking uranium.
+    I would definetely make the jokes a lot different in hindsight but I like to think that gives it a lot charm knowing I made it when my humor was a lot different.
+    Nonetheless and you can play it by clicking on the link below. (This is a PC game please use a computer to play it.)</p>
+       <div class="box">
+       <img src="images/SterotypicalAmericanHighSchool.png" alt="A screenshot of Stereotypical American High School" >
+       </div>
+
+       <div class="links">
+       <a href="https://poggins.itch.io/stereotypical-american-high-school-simulator">Stereotypical American High School Simulator </a>
+       </div>
+  
+  <h3>Into The Deepside</h3>
+  <p>Into The Deepside was the 1st ever real professional game I made with an actual team of people working on the game. I wrote the entire script and all the code for the game in Ren'py. It's an aquatic themed visual novel about exploring the deepside of the ocean and taking down the government which was taken over by evil aliens.
+     It has some comedy aspects and a lot of serious aspects as it is mostly a story about betrayal and friendship.
+     You can play it by clicking on the link below. (This is a PC game please use a computer to play it.)</p>
+
+       <div class="box">
+       <img src="images/IntoTheDeepside.png" alt="A screenshot of Into the Deepside" >
+       </div>
+       <div class="links">
+       <a href="https://poggins.itch.io/into-the-deepside" style="text-align:center">Into The Deepside</a>
+       </div>
+
+  <h3>Stereotypical American Highschool 2 </h3>
+  <p>This game is a sequel to my first one that is currently a work in progress. It's another comedy and I'm making it in Ren'py. My plan is to make the comedy aspect of the game better while also focusing on the narrative aspect that will show you the characters individuality more.
+     The point of the game is to be a good message on how to not judge a book by it's cover and that even if someone is "weird" or "different" that's never a bad thing. </p>
+
+  <h3>The Courage Within </h3>
+  <p> This game is my 2nd real professional work based learning experience with an actual team of people. We're working together to make a rhythm game that will hopefully bring a fun challenge to anyone who plays it.
+      Along with some interactive elements like an over world segment where you can talk to other characters and learn more about the world around you. Or you could just battle them in a rhythm brawl, your choice. </p>
+  <p>
+    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+            alt="Valid CSS!">
+    </a>
+</p>
+<br>
+<div class="footer"><p>That's it. (for this page)</p></div>
+  
+</div>
+</div>
+</body>
+</html>

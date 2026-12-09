@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<title>Roberts Portfolio</title>
+<style>
+
+body {
+  font-family: "Lucida Sans", sans-serif;
+  font-size: 17px;
+  background-image: url("images/Background.png");
+}
+
+.grid-container {
+  display: grid;
+  grid-template-areas:
+    'header'
+    'menu'
+    'main'
+    'footer';
+  background-color: white;
+  gap: 20px;  
+}
+
+.header {
+  grid-area: header;
+  background-color: #032257;
+  text-align: center;
+  color: #ffffff;
+}
+
+.header > h1 {
+  font-size: 40px;
+}
+
+.menu {
+  grid-area: menu;
+  }
+  
+.menu ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li{
+padding:10px;
+margin-bottom: 7px;
+  border-style:groove;
+background-color:rgb(51, 116, 229);
+border-color:rgb(52, 149, 247);
+border-width:10px;
+padding-right:5%;
+}
+.menu li:hover {
+background-color: rgb(59, 144, 241);
+}
+
+  
+.content {
+  grid-area: main;
+}
+
+.content > h1 {
+  font-size: 30px;
+  margin-bottom: 7px;
+}
+
+.content > p {
+  margin-bottom: 7px;
+}
+
+.footer {
+  background-color: #003acc;
+  color: #ffffff;
+  text-align: center;
+}
+
+@media (min-width: 600px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 3 / span 6;}
+  .footer {grid-area: 4 / span 6;}
+}
+
+
+@media (min-width: 768px) {
+  .header {grid-area: 1 / span 6;}
+  .menu {grid-area: 2 / span 1;}
+  .content {grid-area: 2 / span 4;}
+  .facts {grid-area: 2 / span 1;}
+  .footer {grid-area: 10 / span 6;}
+}
+img {
+  display:inline-block;
+  margin:0 auto;
+}
+
+@media only screen and (max-width: 767px) {
+    img {
+        width:100%;
+    }
+}
+
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+
+<div class="grid-container">
+
+
+<div class="header"><h1>Robert's Portfolio</h1></div>
+
+<div class="menu">
+  <ul>
+    <li><a href="Work.html">My Work</a></li>
+    <li><a href="index.html">About Me</a></li>
+    <li><a href="Contact.html">Contact Me</a></li>
+    <li><a href="Resume.html">My Resume</a></li>
+  </ul>
+</div>
+<br>
+
+        
+<div class="content">
+ 
+  <h2>About Me!</h2>
+  <div class="box">
+  </div>
+  <img src="images/Me.png" alt="Marisa Kirisame" >
+  <h3> General information.</h3>
+  <p> My Name is Robert "Poggins" Bliss. I'm a student taking a Gaming and Multimedia class.
+     Personally, I love a good challenge. The story, or even the gameplay itself, can be so amazing, and I think more people should consider video games an art form because it really is so expressive.
+     You can make anything when it comes to video games and put any idea or story in it you have in mind.
+     I think that's what makes video games so good and addictive. I'd be lying if I said I don't spend hours at a time playing these games in my free time.
+     My love for video games is so massive that I decided to make video games myself and give people entertainment because it makes me happy to know that people enjoy what I create. </p>
+  <h4>Where it all started.</h4>
+  <p>
+     You might wonder where all this love for video games comes from. Well, my love for video games mostly comes from when I used to play games on the Wii or the Sega Genesis as a kid.
+     This includes games like Sonic the Hedgehog or Bakugan Battle Brawlers.
+     Despite both being kids' games, they hold a special place in my heart and are huge inspirations for me. And that's really the experience I hope to make, something inspiring that will inspire others to make games and create their own fleshed-out stories.
+     This passion led me to enroll in the Gaming and Multimedia class. </p>
+  <h4>My experiences and plans for the future.</h4>
+  <p>
+    I've just mentioned going to a Gaming and Multimedia class and let me tell you about it.
+    You see in my time of making video games I've made or in the progress of making 4 games.
+    2 of them are finished, 2 of them are a work in progress. Let me tell you about the finished ones first.
+    You see my 1st game me and my peer Aden made in my Sophomore year in video game development class at my main school.
+    It was called “Stereotypical American High school” and it was a comedy visual novel game about different characters in a high school who were way too wacky for your average school like a janitor whose also a wizard.
+    It was done mostly by me but my good buddy Aden Ernst who helped me come up with characters while I did all the coding and script writing. </p>
+  <p>
+    My 2nd full game it was another visual novel called "Into the Deepside" this time made completely in Ren'py.
+    Which is a game engine based off python for the purpose of making visual novels.
+    This was my 1st game where I worked with a full team and it was so we could practice professionalism and doing things like pitching our game to potential investors and practicing teamwork, both excellent skills to have.
+    When making this game I did all the coding and script writing while my teammates did the art and music.
+    (You can learn more about these games in the "My Work" section) My goal is to get employed at a video game company or become a solo indie developer where I make my own games. And I would also like to live a comfortable life where I can do my dream job of making games for people to play and enjoy just as much as I enjoy playing video games. My actual plan is to go to college for video game development to learn even more because even now I only know so much about making these games that I love so much. But in due time I will learn more and make even more games for people to play and enjoy.
+    But in due time I will learn more and make even more games for people to play and enjoy. </p>
+<p>
+    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+            alt="Valid CSS!">
+    </a>
+</p>
+</div>  
+
+<br>
+<div class="footer"><p>That's it. (for this page)</p></div>
+  
+</div>
+</html>
